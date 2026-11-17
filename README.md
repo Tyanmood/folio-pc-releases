@@ -24,5 +24,5 @@ Folio saves answers, reading marks and recordings in your browser profile. Reope
 
 ## Updates
 
-Folio checks GitHub automatically when you open the workbook online. When **Download and install update** appears, click it to update your workbook in place. The current public edition is **Folio PC 1.1**. Its GitHub build tag is `v1.3.1`, which older copies may show in the update prompt.
+Folio checks GitHub automatically when you open the workbook online. When **Download and install update** appears, click it to update your workbook in place. The current edition and its build number are listed in the [release notes](https://github.com/Tyanmood/folio-pc-releases/releases/latest). Older copies may show the build number in the update prompt.
 
